@@ -14,5 +14,5 @@ Welcome to the CS3370-Project_1 wiki!
 ###Setport Automated Testing
 1. Follow the installation instructions above
 
-2. To run the automated tests enter the following command in the terminal after compiling the .cpp 
-$ ./setporttesting.cpp.o
+2. To run the automated tests enter the following command in the terminal after compiling the .cpp  
+ $ ./setporttesting.cpp.o
