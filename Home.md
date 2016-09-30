@@ -5,7 +5,7 @@ Welcome to the CS3370-Project_1 wiki!
 
 2. In a terminal run run the following command:  
  $ ./install-setport.bash  
- if you get an error about permissions run the following command:  
+  if you get an error about permissions run the following command:  
  $ chmod u+x ./install-setport.bash  
 
 3. you can now run the setport program
